@@ -1,0 +1,8 @@
+{{ define "main" }}
+<div class="pub">
+  <div class="article-container pt-3">
+    <h1>{{ .Title }}</h1>
+    <p class="publication-venue">{{ .Params.publication | markdownify }}</p>
+  </div>
+</div>
+{{ end }}
