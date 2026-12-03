@@ -27,7 +27,7 @@ sections:
 
         ### Precision psychiatry
 
-        I study factors associated with antidepressant treatment dropout and investigate what predictive models can reveal beyond expert-defined clinical features.
+        I study factors associated with antidepressant treatment dropout and investigate what predictive models can reveal beyond expert-defined clinical features. In a study of 134,799 adults with major depression, my colleagues and I used electronic health records to [identify a subgroup for whom dropout was more predictable](/publication/predictable-antidepressant-outcomes/).
     design:
       columns: '2'
   - block: collection

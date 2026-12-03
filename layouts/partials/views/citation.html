@@ -4,12 +4,14 @@
   <h3 class="publication-title">
     <a href="{{ $item.RelPermalink }}">{{ $item.Title }}</a>
   </h3>
-  {{ if eq $item.Layout "accepted" }}
-  <p class="publication-venue">{{ $item.Params.publication | markdownify }}</p>
-  {{ else }}
+  {{ with $item.Params.authors }}
   <div class="article-metadata li-cite-author">
     {{ partial "page_metadata_authors" $item }}
   </div>
+  {{ end }}
+  {{ if eq $item.Layout "accepted" }}
+  <p class="publication-venue">{{ $item.Params.publication | markdownify }}</p>
+  {{ else }}
   <p class="publication-venue">
     {{- with ($item.Params.publication_short | default $item.Params.publication) -}}
       {{ . | markdownify }}<span aria-hidden="true"> &middot; </span>
