@@ -11,5 +11,6 @@ date: 2026-12-03
 publication_types: ['2']
 publication: 'Accepted for publication.'
 featured: true
-featured_order: 0
+featured_order: -1
+weight: -2
 ---

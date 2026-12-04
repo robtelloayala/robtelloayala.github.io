@@ -39,7 +39,7 @@ sections:
         folders:
           - publication
         featured_only: true
-      count: 5
+      count: 6
       sort_by: Params.featured_order
       sort_ascending: true
       archive:
