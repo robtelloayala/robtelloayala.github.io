@@ -13,6 +13,10 @@ authors:
   - Patrick T. Ellinor
   - Finale Doshi-Velez
   - Akl C. Fahed
+starred_authors:
+  - Kelvin Supriami
+  - Jennifer L. Halford
+  - admin
 layout: accepted
 date: 2026-12-04
 publication_types: ['2']
