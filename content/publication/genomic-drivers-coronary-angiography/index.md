@@ -39,8 +39,7 @@ abstract: This study evaluates genomic markers associated with coronary artery d
 summary: Genomic risk factors for angiographic coronary disease burden and downstream cardiovascular outcomes.
 
 tags: []
-featured: true
-featured_order: 4
+featured: false
 
 links:
   - name: Article
